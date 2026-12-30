@@ -41,8 +41,6 @@ The PCA experiment reduced the input dimensionality to two principal components 
 
 However, the PCA-based ANN achieved lower classification accuracy than the original ANN.
 
-This experiment demonstrates that dimensionality reduction does not necessarily improve classification performance, as some information useful for distinguishing classes may be lost.
-
 ## Technologies Used
 - Python
 - Pandas
